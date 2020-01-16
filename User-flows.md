@@ -4,7 +4,7 @@ Scroll view with items to bid on
 Upload item button to add new item
 Detailed view of an item
 If Raffle is ongoing
-# of tickets sold, time left, buy tickets flow
+\# of tickets sold, time left, buy tickets flow
 If Raffle is over
 Results? 
 Personal page:
